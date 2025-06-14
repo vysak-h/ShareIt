@@ -1,0 +1,9 @@
+.GenerateButton{
+    border-radius: 25px;
+    min-width: 200px;
+}
+
+.KeyInput{
+    height: 50px;
+    font-size: 1rem;
+}

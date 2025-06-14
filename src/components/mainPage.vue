@@ -5,7 +5,7 @@ import IndexPage  from './IndexPage.vue';
 
 <template>
     <div class="mainDiv container-fluid p-4">
-        <div class="container contentDiv">
+        <div class="container contentDiv position-absolute top-50 start-50 translate-middle">
             <header>
                 <div class="wrapper d-flex justify-content-center">
                     <Heading />
